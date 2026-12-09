@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "318916981722",
+    "project_id": "aplikasi-firebase-2ad25",
+    "storage_bucket": "aplikasi-firebase-2ad25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318916981722:android:b5d9ddc0c598e544c246e3",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlZP2-SdimSQs_yNqTtCgmEiyOIWb2MqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318916981722:android:bf4a4e921e9f511dc246e3",
+        "android_client_info": {
+          "package_name": "id.ac.uny.ti.kampusku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlZP2-SdimSQs_yNqTtCgmEiyOIWb2MqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
