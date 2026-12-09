@@ -18,8 +18,8 @@
 | :--- | :--- | :--- |
 | **Daffa Taufiqurahman** | `24051130086` | Software Architecture, Firebase Authentication, Cloud Firestore, Security Rules, Integrasi Sistem |
 | **Mitchel Artica** | `24051130090` | UI/UX Design (*Modern Academic Productivity*), Dashboard Akademik, Reusable Widgets, Profil & `SharedPreferences` |
-| **Angga Baihaqi** | Anggota Kelompok 6 | Manajemen Jadwal Kuliah (CRUD, Filter Hari, Tampilan Mingguan, Validasi Jam, Deteksi Bentrok), Cache SQLite |
-| **Afriza Rizky Pratama** | Anggota Kelompok 6 | Manajemen Tugas Kuliah (CRUD, Prioritas, Pencarian & Filter, Status Dinamis), Kalender Akademik, Pengingat & REST API Hari Libur |
+| **Angga Baihaqi** | `24051130093` | Manajemen Jadwal Kuliah (CRUD, Filter Hari, Tampilan Mingguan, Validasi Jam, Deteksi Bentrok), Cache SQLite |
+| **Afriza Rizky Pratama** | `24051130089` | Manajemen Tugas Kuliah (CRUD, Prioritas, Pencarian & Filter, Status Dinamis), Kalender Akademik, Pengingat & REST API Hari Libur |
 
 ---
 

@@ -21,8 +21,8 @@ Sesuai instruksi resmi dosen (*"Semua anggota kelompok ikut menulis kode dan men
 | :--- | :--- | :--- |
 | **Daffa Taufiqurahman** | 24051130086 | Arsitektur inti, Konfigurasi Firebase Auth & Firestore, Autentikasi (Splash, Login, Register, Lupa Sandi), Keamanan & Integrasi Proyek |
 | **Mitchel Artica** | 24051130090 | Desain UI/UX (Design System, Tema Material 3), Dashboard Akademik, Reusable Widgets, Profil & Pengaturan (`SharedPreferences`) |
-| **Angga Baihaqi** | *(Perlu konfirmasi)* | Manajemen Jadwal Kuliah (CRUD, Filter Hari, Tampilan Mingguan, Validasi Jam, Deteksi Bentrok Jadwal), Cache SQLite Jadwal |
-| **Afriza Rizky Pratama** | *(Perlu konfirmasi)* | Manajemen Tugas Kuliah (CRUD, Prioritas, Pencarian & Filter, Kalkulasi Status Tenggat), Kalender Akademik, Pengingat & REST API Hari Libur |
+| **Angga Baihaqi** | 24051130093 | Manajemen Jadwal Kuliah (CRUD, Filter Hari, Tampilan Mingguan, Validasi Jam, Deteksi Bentrok Jadwal), Cache SQLite Jadwal |
+| **Afriza Rizky Pratama** | 24051130089 | Manajemen Tugas Kuliah (CRUD, Prioritas, Pencarian & Filter, Kalkulasi Status Tenggat), Kalender Akademik, Pengingat & REST API Hari Libur |
 
 ---
 

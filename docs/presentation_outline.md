@@ -11,8 +11,8 @@ Dokumen ini berisi naskah siap salin, referensi file, potongan kode kunci, dan d
 - **Kelompok 6**:
   1. Daffa Taufiqurahman (`24051130086`)
   2. Mitchel Artica (`24051130090`)
-  3. Angga Baihaqi *(Lengkapi NIM pada slide)*
-  4. Afriza Rizky Pratama *(Lengkapi NIM pada slide)*
+  3. Angga Baihaqi (`24051130093`)
+  4. Afriza Rizky Pratama (`24051130089`)
 - **Visual**: Logo aplikasi [`assets/images/kampusku_logo.png`](../assets/images/kampusku_logo.png).
 
 ---

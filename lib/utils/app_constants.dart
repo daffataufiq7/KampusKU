@@ -23,12 +23,12 @@ class AppConstants {
     },
     <String, String>{
       'name': 'Angga Baihaqi',
-      'nim': 'Anggota Kelompok 6',
+      'nim': '24051130093',
       'role': 'Manajemen Jadwal Kuliah & Cache SQLite',
     },
     <String, String>{
       'name': 'Afriza Rizky Pratama',
-      'nim': 'Anggota Kelompok 6',
+      'nim': '24051130089',
       'role': 'Manajemen Tugas, Kalender & REST API Libur',
     },
   ];
